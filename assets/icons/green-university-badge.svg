@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="title desc">
+  <title id="title">Green University badge</title>
+  <desc id="desc">Custom portfolio badge for Green University of Bangladesh</desc>
+  <defs>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#16a34a"/>
+      <stop offset="1" stop-color="#0f766e"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="240" rx="54" fill="#ecfdf5"/>
+  <circle cx="120" cy="120" r="78" fill="url(#g)"/>
+  <path d="M75 126c29-5 49-24 59-57 14 27 25 43 56 49-25 6-42 18-55 47-17-28-34-37-60-39z" fill="#fff" opacity=".94"/>
+  <text x="120" y="206" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#064e3b">GUB</text>
+</svg>

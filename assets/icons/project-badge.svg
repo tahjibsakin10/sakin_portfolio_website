@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="title desc">
+  <title id="title">Project badge</title>
+  <desc id="desc">Custom portfolio badge for projects and entrepreneurship</desc>
+  <defs>
+    <linearGradient id="p" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#7c3aed"/>
+      <stop offset="1" stop-color="#db2777"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="240" rx="54" fill="#fdf2f8"/>
+  <circle cx="120" cy="116" r="66" fill="url(#p)"/>
+  <path d="M87 119l23 23 47-58" fill="none" stroke="#fff" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="120" y="206" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#831843">WORK</text>
+</svg>

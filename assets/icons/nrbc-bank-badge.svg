@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="title desc">
+  <title id="title">NRBC Bank badge</title>
+  <desc id="desc">Custom portfolio badge for NRBC Bank PLC</desc>
+  <defs>
+    <linearGradient id="b" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#0f4c81"/>
+      <stop offset="1" stop-color="#1d4ed8"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="240" rx="54" fill="#eff6ff"/>
+  <rect x="54" y="82" width="132" height="88" rx="18" fill="url(#b)"/>
+  <path d="M60 76h120l-60-34-60 34z" fill="#38bdf8"/>
+  <path d="M80 96h18v56H80zm31 0h18v56h-18zm31 0h18v56h-18z" fill="#fff" opacity=".94"/>
+  <text x="120" y="206" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#1e3a8a">NRBC</text>
+</svg>
